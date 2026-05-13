@@ -1,0 +1,2 @@
+# minoiym-bot
+Сборник Ai
